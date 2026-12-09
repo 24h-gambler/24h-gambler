@@ -3,6 +3,8 @@
 I watch people long enough for *"why do they do that?"* to click — then decide what to build.
 Product planner & UX researcher · co-founder of a 2-person app studio · Seoul.
 
+<img src="./numbers.svg" alt="0.8% to 3.6% · 16.3% CTR vs 6.0% played · 4.4% pay conversion · 48% repurchase" width="100%">
+
 ### Said → Did → Built
 
 | They said | What they actually did | What I built |
