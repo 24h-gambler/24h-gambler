@@ -1,4 +1,4 @@
-<img src="./header.svg" alt="What people say. What people do. I build in the gap." width="100%">
+<img src="./header-v2.svg" alt="What people say. What people do. I build in the gap." width="100%">
 
 I watch people long enough for *"why do they do that?"* to click — then decide what to build.
 Product planner & UX researcher · co-founder of a 2-person app studio · Seoul.
